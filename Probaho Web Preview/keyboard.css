@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(17 24 39 / 1);
+  font-family:
+    Hind Siliguri,
+    Kalpurush,
+    sans-serif;
+}
+
+textarea.typer {
+  background-color: rgb(9 13 22 / 1);
+  color: rgb(255 255 255 / 1);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  width: 70%;
+  min-width: 450px;
+  max-width: 750px;
+  display: block;
+  margin: auto;
+  margin-bottom: 2em;
+  margin-top: 2em;
+  font-size: 1.6em;
+  font-weight: 600;
+
+  font-family:
+    Hind Siliguri,
+    Kalpurush,
+    sans-serif;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.key {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 800;
+  font-family:
+    Hind Siliguri,
+    Kalpurush,
+    sans-serif;
+
+  color: rgb(255 255 255 / 1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  user-select: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0.5rem;
+  position: relative;
+
+  border-radius: 0.5rem;
+}
+
+.key.enabled {
+  border: 1px solid rgb(34 197 94 / 0.8);
+  background-color: rgb(20 83 45 / 0.6);
+}
+
+.keyboard-row {
+  gap: 0.5rem;
+  justify-content: center;
+  display: flex;
+}
+.keyboard-row:nth-child(1) .key:nth-child(5),
+.keyboard-row:nth-child(1) .key:nth-child(6),
+.keyboard-row:nth-child(2) .key:nth-child(5),
+.keyboard-row:nth-child(2) .key:nth-child(6),
+.keyboard-row:nth-child(3) .key:nth-child(5) {
+  border: 1px solid rgba(192, 246, 212, 0.8);
+  background-color: rgba(66, 145, 60, 0.6);
+}
+
+.keyboard-row:nth-child(2) .key:nth-child(4),
+.keyboard-row:nth-child(2) .key:nth-child(7) {
+  border: 1px solid rgba(229, 82, 82, 0.8);
+  background-color: rgba(74, 20, 20, 0.6);
+}
+
+.key-row-1,
+.key-row-2 {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.key-row-1 {
+  font-size: 0.8em;
+  opacity: 0.9;
+}
+
+.key-row-1 > *:last-child {
+  opacity: 0.7;
+  font-size: 0.8em;
+}
+.key-row-2 > *:last-child {
+  opacity: 0.63;
+  font-size: 0.75em;
+}
+
+.settings-bar {
+  display: flex;
+  gap: 1em;
+  justify-content: end;
+}
+.toggle {
+  font-size: 0.9em;
+  padding: 0.5em 1.5em;
+  background-color: rgba(0, 0, 0, 0.085);
+  color: rgba(255, 255, 255, 0.759);
+  font-weight: 600;
+  border-radius: 2em;
+  cursor: pointer;
+  transition: 200ms all ease;
+}
+
+.toggle.active {
+  border: 1px solid rgb(34 197 94 / 0.8);
+  background-color: rgb(20 83 45 / 0.6);
+}
